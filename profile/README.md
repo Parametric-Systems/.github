@@ -6,6 +6,7 @@ Parametric Systems, Inc. is a Delaware company with its team based in Dubai, UAE
 
 - Website: https://www.parametric.build
 - LinkedIn: https://www.linkedin.com/company/parametricbuild/
+- Buyer's guide to oil and gas estimating software: https://oilandgasestimating.com
 
 **What we work on:** engineering-drawing understanding (P&ID symbol and line detection), material take-off, estimating from historical prices, and RFQ and bid-comparison workflows for EPC contractors, fabricators and operators.
 
